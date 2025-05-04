@@ -14,7 +14,7 @@ Here is my text
 
 
 ## Tabs
-[Watch on YouTube](https://www.youtube.com/watch?v=zMBtWWvbh50)
+
 [![Watch the video](https://img.youtube.com/vi/zMBtWWvbh50/0.jpg)](https://www.youtube.com/watch?v=zMBtWWvbh50)
 
 
